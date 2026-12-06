@@ -100,7 +100,9 @@ The DevOps Visit Tracker demonstrates multi-container application architecture, 
 ### Application Dashboard
 
 ![DevOps Visit Tracker](flask-redis/screenshots/dashboard.png)
+### Project Overview
 
+![Project Overview](flask-redis/screenshots/about.png)
 ## Technical Capabilities
 
 - Containerisation
